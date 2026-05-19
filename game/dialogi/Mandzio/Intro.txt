@@ -1,0 +1,21 @@
+Witaj podrozniku! Ja nazywam sie sir general Kasztelan the 3rd i bede twoim przewodnikiem po tym swiecie.
+!pressenter!
+Pewnie sie zastanawiasz co tu sie dzieje, wiec ci opowiem.
+!pressenter!
+Znalazles sie w lesie na polodnie od wioski. W tym lesie mieszkaja rozne stwory, ktore chca cie zjesc.
+!pressenter!
+Twoim zadaniem jest przejsc przez ten las i dotrzec do wioski, ktora znajduje sie na gorce. Aby tam dotrzec idz w kierunku najblizszych domow.
+!pressenter!
+W tym celu pomoge ci obrac sciezke twoich zdolnosci jako podroznik.
+!pressenter!
+Najpierw powiedz mi jak sie nazywasz.
+!playername!
+Witaj %playername%! Jestem Kasztelanem i bede twoim doradca.
+Zacznijmy od tego jaka chcesz pelnic role. 
+!pressenter!
+!kreatorpostaci!
+wow ale postac! Dobry wybor!
+Jak chcialbys nazwac swoja podroz?
+!savename!
+Teraz mozesz isc juz do wioski, ja sie tam znajduje. Nie przeszkadzam ci wiecej... ZYCZE MILEJ PODROZY!
+!quest!

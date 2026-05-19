@@ -1,0 +1,2 @@
+ej ty chcialbys sie moze do mnie przylaczyc bo brakuje mi ludzi ok? tak/nie
+!getplayertext!

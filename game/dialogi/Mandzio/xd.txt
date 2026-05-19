@@ -1,0 +1,20 @@
+Witaj podrozniku! Ja nazywam sie sir general mandzio the 3rd i bede twoim przewodnikiem po tym swiecie.
+!pressenter!
+Pewnie sie zastanawiasz co tu sie dzieje, wiec ci opowiem.
+!pressenter!
+Znalazles sie w lesie, w ktorym mieszkaja rozne stwory, ktore chca cie zjesc.
+!pressenter!
+Twoim zadaniem jest przejsc przez ten las i dotrzec do wioski, ktora znaduje się na gorce. Aby tam dotrzeć po prostu idz do gory.
+!pressenter!
+W tym celu pomoge ci obrac sciezke twoich zdolnosci jako podroznik.
+!pressenter!
+Najpierw powiedz mi jak sie nazywasz.
+!playername!
+Witaj %playername%! Jestem mandzio i bede twoim przewodnikiem po tym swiecie.
+Zacznijmy od tego jaką chcesz pelnic role. 
+!pressenter!
+!kreatorpostaci!
+wow ale postac! Dobry wybor!
+!pressenter!
+Teraz mozesz isc już do wioski. Nie przeszkadzam ci wiecej... ZYCZE MILEJ PODROZY!
+

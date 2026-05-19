@@ -1,0 +1,2 @@
+LOG: [ 0.081 ] ( I_logger.<init>(I_logger.java:25) ): Logger initialized, Current time: 08-34-43-029 2024-04-09
+ERROR: [ 0.218 ] ( I_dialog.<init>(I_dialog.java:22) ): .\dialogi\Mandzio\Intro.txt (System nie mo¿e odnaleŸæ okreœlonej œcie¿ki)

@@ -1,0 +1,96 @@
+LOG: [ 0.032 ] ( I_logger.<init>(I_logger.java:25) ): Logger initialized, Current time: 16-02-13-598 2026-05-19
+ERROR: [ 0.158 ] ( I_dialog.<init>(I_dialog.java:22) ): ./dialogi/KwaterMistrz/Intro.txt (No such file or directory)
+ERROR: [ 0.167 ] ( I_dialog.<init>(I_dialog.java:22) ): ./dialogi/KwaterMistrz/Intro.txt (No such file or directory)
+ERROR: [ 28.681 ] ( I_audio.<init>(I_audio.java:20) ): Couldn't load audio file: File of unsupported format
+ERROR: [ 28.686 ] ( I_audio.<init>(I_audio.java:26) ): Couldn't open audio stream: Cannot invoke "javax.sound.sampled.AudioInputStream.getFormat()" because "stream" is null
+LOG: [ 28.823 ] ( I_main.<init>(I_main.java:277) ): Gra ruszyla
+LOG: [ 28.825 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 1
+LOG: [ 28.83 ] ( I_main.addDialogEvent(I_main.java:1719) ): Dialog event added: V_DemonCondition
+LOG: [ 30.934 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: pressenter
+ERROR: [ 30.934 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 32.406 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 33.592 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: pressenter
+ERROR: [ 33.592 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 33.946 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 36.008 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: pressenter
+ERROR: [ 36.008 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 36.616 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 39.321 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: pressenter
+ERROR: [ 39.321 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 39.97 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 41.166 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: pressenter
+ERROR: [ 41.166 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 41.792 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 42.523 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: playername
+ERROR: [ 42.523 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 47.478 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 48.484 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 49.399 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: pressenter
+ERROR: [ 49.399 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 50.045 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: kreatorpostaci
+ERROR: [ 50.045 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 59.832 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command:  Dobry wybor
+ERROR: [ 59.833 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 59.865 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 60.489 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: savename
+ERROR: [ 60.489 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+ERROR: [ 63.34 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 65.242 ] ( I_typingAnimation.<init>(I_typingAnimation.java:21) ): exec name command: quest
+ERROR: [ 65.242 ] ( I_main.delay(I_main.java:1510) ): Couldn't delay: sleep interrupted
+LOG: [ 65.257 ] ( V_QuestInitializer.startQuest(V_Quest.java:20) ): Starting Quest: Zawalcz z kwatermistrzem
+LOG: [ 68.501 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 2
+INFO: [ 68.505 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: dol
+INFO: [ 68.512 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w dul...
+LOG: [ 70.198 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 3
+INFO: [ 70.2 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: dol
+INFO: [ 70.204 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w dul...
+LOG: [ 71.954 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 4
+INFO: [ 71.956 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 71.96 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 106.284 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 5
+INFO: [ 106.287 ] ( I_userInput.commandHandler(I_userInput.java:60) ): User entered a command: /setgui 3
+LOG: [ 106.327 ] ( I_main.drawRozejrzyj(I_main.java:559) ): Rendering 3d map...
+LOG: [ 127.664 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 6
+INFO: [ 127.666 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: dol
+INFO: [ 127.669 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w dul...
+LOG: [ 129.803 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 7
+INFO: [ 129.805 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: dol
+INFO: [ 129.809 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w dul...
+LOG: [ 131.191 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 8
+INFO: [ 131.193 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 131.196 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 133.012 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 9
+INFO: [ 133.014 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 133.017 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 134.087 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 10
+INFO: [ 134.089 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 134.092 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 134.614 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 11
+INFO: [ 134.615 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 134.618 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 135.084 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 12
+INFO: [ 135.086 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 135.09 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 135.339 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 13
+INFO: [ 135.341 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 135.343 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 136.37 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 14
+INFO: [ 136.372 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 136.375 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 137.255 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 15
+INFO: [ 137.257 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 137.259 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 138.075 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 16
+INFO: [ 138.077 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 138.08 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 138.741 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 17
+INFO: [ 138.743 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 138.746 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 139.428 ] ( I_main.lambda$new$0(I_main.java:283) ): Update: 18
+INFO: [ 139.43 ] ( I_userInput.userInput(I_userInput.java:39) ): User said: lewo
+INFO: [ 139.665 ] ( I_userInput.addRozmowcaMessage(I_userInput.java:77) ): Ty said: Idym w lewo...
+LOG: [ 160.444 ] ( I_prog$1.run(I_prog.java:53) ): Ctrl+C pressed or window closed, exiting... num of threads: 11
+LOG: [ 160.493 ] ( I_prog$1.run(I_prog.java:67) ): All threads stopped, exiting...
+LOG: [ 160.494 ] ( I_prog.saveGame(I_prog.java:90) ): Saving game...
+LOG: [ 160.631 ] ( I_prog.saveGame(I_prog.java:154) ): Game saved.
+LOG: [ 160.631 ] ( I_prog.wyjdzzgry(I_prog.java:320) ): Exiting game...
